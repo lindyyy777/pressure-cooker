@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hotel Mystère • Pressure Cooker</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Montserrat:wght@300;400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="bg"></div>
+  <main class="shell">
+    <header class="marquee" aria-label="Hotel Mystère Pressure Cooker">
+      <div class="marquee__top">HOTEL MYSTÈRE</div>
+      <div class="marquee__bottom">PRESSURE COOKER</div>
+    </header>
+
+    <section class="card">
+      <div class="timer-wrap">
+        <div id="timer" class="timer" aria-live="polite">0.00s</div>
+        <div class="subtext">Press &amp; hold the bell. Release to lock your time.</div>
+      </div>
+
+      <button id="holdBtn" class="bell" aria-label="Hold the bell to compete" oncontextmenu="return false;">
+        <span class="bell__clapper"></span>
+        <span class="bell__label">HOLD</span>
+      </button>
+
+      <form class="controls" onsubmit="return false;">
+        <label for="name" class="input-label">Guest Name</label>
+        <input id="name" class="input" placeholder="Type your alias…" maxlength="40" />
+      </form>
+    </section>
+
+    <section class="leaderboard card" aria-labelledby="lb-title">
+      <h2 id="lb-title" class="card__title">Leaderboard</h2>
+      <ol id="scores" class="scores" start="1" aria-live="polite"></ol>
+    </section>
+
+    <footer class="foot">
+      <p>Theme: <strong>Hotel Mystère</strong> • Season Event</p>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
